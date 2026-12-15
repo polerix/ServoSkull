@@ -29,7 +29,6 @@
     "preview": "vite preview"
   },
   "devDependencies": {
-    "@svgr/cli": "^6.5.0",
     "@tailwindcss/typography": "^0.5.15",
     "@testing-library/jest-dom": "^5.16.5",
     "@testing-library/react": "^13.4.0",
