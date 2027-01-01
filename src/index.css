@@ -1,0 +1,70 @@
+@tailwind base;
+
+@tailwind components;
+
+@tailwind utilities;
+
+
+#root {
+  @apply overflow-x-hidden;
+}
+
+@font-face {
+  font-family: "Copperplate";
+  src: url("./fonts/CopperplateGothic.ttf") format('truetype');
+
+}
+
+/* ---- Cogitator terminal treatment ---- */
+.crt-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  pointer-events: none;
+  background:
+    repeating-linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0) 0,
+      rgba(0, 0, 0, 0) 2px,
+      rgba(0, 0, 0, 0.18) 3px
+    ),
+    radial-gradient(ellipse at center, rgba(0, 0, 0, 0) 55%, rgba(0, 0, 0, 0.55) 100%);
+  animation: crt-flicker 6s infinite steps(1);
+}
+
+@keyframes crt-flicker {
+  0%, 100% { opacity: 1; }
+  47% { opacity: 1; }
+  48% { opacity: 0.86; }
+  49% { opacity: 1; }
+  83% { opacity: 0.93; }
+  84% { opacity: 1; }
+}
+
+.phosphor {
+  text-shadow: 0 0 6px rgba(114, 234, 246, 0.55), 0 0 18px rgba(64, 224, 208, 0.25);
+}
+
+.cursor-blink {
+  animation: cursor-blink 1s infinite steps(1);
+}
+
+@keyframes cursor-blink {
+  50% { opacity: 0; }
+}
+
+.stamp {
+  transform: rotate(-6deg);
+  border: 2px solid currentColor;
+  padding: 0.1rem 0.6rem;
+  letter-spacing: 0.15em;
+  font-weight: 700;
+  opacity: 0.85;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .crt-overlay,
+  .cursor-blink {
+    animation: none;
+  }
+}
