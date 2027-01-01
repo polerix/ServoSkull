@@ -101,6 +101,18 @@
       transition: background 0.2s;
     }
     .back-btn:hover { background: var(--blue); color: #000; }
+    /* SUBSYSTEM TILES */
+    .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; }
+    .tile {
+      display: flex; flex-direction: column; gap: 6px; text-decoration: none;
+      background: rgba(255,255,255,0.03); border: 1px solid var(--border);
+      border-left: 22px solid var(--tile, var(--orange)); border-radius: 0 18px 18px 0;
+      padding: 14px 18px; transition: background 0.2s, box-shadow 0.2s;
+    }
+    .tile:hover, .tile:focus-visible { background: rgba(255,153,0,0.09); box-shadow: 0 0 18px rgba(255,153,0,0.18); outline: none; }
+    .tile-name { font-family: 'Orbitron', sans-serif; font-size: 13px; font-weight: 800; letter-spacing: 3px; color: var(--tile, var(--orange)); text-transform: uppercase; }
+    .tile-desc { color: #ccddff; font-size: 0.85rem; line-height: 1.5; }
+    .fineprint { color: var(--teal); font-size: 0.7rem; letter-spacing: 1px; line-height: 1.6; max-width: 680px; }
     /* FOOTER */
     footer { text-align: center; padding: 20px 0; color: var(--teal); font-size: 10px; letter-spacing: 3px; border-top: 1px solid var(--border); }
     /* RESPONSIVE */
@@ -144,12 +156,38 @@
       <div class="panel">
         <div>
           <div class="type-tag">// APPLICATION</div>
-          <p class="description">An Adeptus Mechanicus servo-skull interface for Warhammer 40,000. Tracks cogitator data, litanies of maintenance, and the sacred rites of the Omnissiah across your campaign sessions.</p>
+          <p class="description">A grimdark registry of Adeptus Mechanicus servo-skulls for Warhammer 40,000. Read the dossiers of canon and registered units, inscribe your own skull into the Codex, design a servitor-skull chassis with its pinout and parts list, and consult the technical and lore references.</p>
         </div>
         <div class="launch-wrap">
           <a href="app.html" class="lcars-btn">LAUNCH</a>
           <a href="https://polerix.github.io/big0time/" class="back-btn">← INDEX</a>
         </div>
+      </div>
+      <div class="divider">
+        <div class="div-pill"></div>
+        <div class="div-label">SUBSYSTEMS</div>
+        <div class="div-bar"></div>
+      </div>
+      <div class="panel">
+        <nav class="tiles" aria-label="Servo Skull subsystems">
+          <a class="tile" style="--tile: var(--amber)" href="app.html#/codex">
+            <span class="tile-name">Codex</span>
+            <span class="tile-desc">Dossiers of canon and registered servo-skulls.</span>
+          </a>
+          <a class="tile" style="--tile: var(--blue)" href="app.html#/codex/register">
+            <span class="tile-name">Register</span>
+            <span class="tile-desc">Inscribe your own unit. Kept in this browser only.</span>
+          </a>
+          <a class="tile" style="--tile: var(--red)" href="app.html#/design">
+            <span class="tile-name">Design</span>
+            <span class="tile-desc">Assemble a chassis, allocate pins, build a parts list.</span>
+          </a>
+          <a class="tile" style="--tile: var(--lavender)" href="app.html#/codex/docs">
+            <span class="tile-name">Archives</span>
+            <span class="tile-desc">Firmware, lore and protocol references.</span>
+          </a>
+        </nav>
+        <p class="fineprint">Unofficial fan project, made for fun. Not affiliated with or endorsed by Games Workshop. No real personnel are recorded here.</p>
       </div>
       <footer>LCARS INTERFACE // BIG0TIME PROJECT DATABASE // STARFLEET SUBSPACE NODE</footer>
     </main>
