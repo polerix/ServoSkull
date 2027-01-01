@@ -17,6 +17,12 @@ updates:
     schedule:
       interval: monthly
     open-pull-requests-limit: 3
+    # Declined majors: Headless UI v2 needs a migration; jest-dom 8 is a 3-major jump.
+    ignore:
+      - dependency-name: '@headlessui/react'
+        update-types: ['version-update:semver-major']
+      - dependency-name: '@testing-library/jest-dom'
+        update-types: ['version-update:semver-major']
     groups:
       npm-minor-and-patch:
         applies-to: version-updates
