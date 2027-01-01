@@ -21,6 +21,12 @@ const Center = () => {
           >
             Track Servitor Skull
           </Link>
+          <Link
+            to="/codex/register"
+            className="bg-transparent opacity-80 border-solid border-3 border-[#D4FFFD] rounded-lg p-2 md:p-3 font-copperplate text-[#D4FFFD] hover:bg-[#72eaf6] hover:text-black"
+          >
+            Register Servitor Skull
+          </Link>
         </div>
       </div>
     </div>

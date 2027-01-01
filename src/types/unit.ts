@@ -12,6 +12,15 @@ export type UnitStatus =
   | 'DESTROYED'
   | 'DECOMMISSIONED';
 
+// 1-10 ratings shown on a unit's dossier stat block.
+export interface UnitProfile {
+  cogitation: number;
+  sensorium: number;
+  locomotion: number;
+  sanctity: number;
+  integrity: number;
+}
+
 export interface Unit {
   designation: string;
   class: string;
@@ -24,4 +33,7 @@ export interface Unit {
   status: UnitStatus;
   statusNotes?: string;
   lastUpdated?: string;
+  serial?: string;
+  profile?: UnitProfile;
+  wargear?: string[];
 }
