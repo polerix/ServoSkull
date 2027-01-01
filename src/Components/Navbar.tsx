@@ -45,9 +45,6 @@ const Navbar = () => {
             <RouterLink to="/design">Design Servitor Skull</RouterLink>
           </li>
           <li className="md:mx-5 mt-2 hover:text-[#72eaf6] hover:border-t-2 border-[#72EAF6]">
-            <RouterLink to="/codex/register">Codex Registry</RouterLink>
-          </li>
-          <li className="md:mx-5 mt-2 hover:text-[#72eaf6] hover:border-t-2 border-[#72EAF6]">
             <RouterLink to="/codex">Codex</RouterLink>
           </li>
         </ul>
@@ -83,9 +80,6 @@ const Navbar = () => {
             </li>
             <li className="md:mx-5 mt-2 hover:text-[#72eaf6] hover:border-t-2 border-[#72EAF6]">
               <RouterLink to="/design">Design Servitor Skull</RouterLink>
-            </li>
-            <li className="md:mx-5 mt-2 hover:text-[#72eaf6] hover:border-t-2 border-[#72EAF6]">
-              <RouterLink to="/codex/register">Codex Registry</RouterLink>
             </li>
             <li className="md:mx-5 mt-2 hover:text-[#72eaf6] hover:border-t-2 border-[#72EAF6]">
               <RouterLink to="/codex">Codex</RouterLink>
